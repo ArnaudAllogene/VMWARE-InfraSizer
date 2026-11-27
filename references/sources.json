@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "references": [
+    {
+      "product": "VCF Operations",
+      "version": "8.18.x",
+      "url": "https://knowledge.broadcom.com/external/article/369262/vmware-operations-sizing-guidelines-and.html",
+      "basis": "User-supplied VCFoperationssizing_8.18_Updated.xlsx, Overall Scaling rows 7–24",
+      "reviewed": "2026-11-27",
+      "status": "Workbook values inspected; online KB not independently verified in this update",
+      "scope": "Standard memory; no extended sizing"
+    }
+  ]
+}
